@@ -1,9 +1,9 @@
 ## Hi there 👋
-# ANDRIANANTENAINA Zo Lalaina Andrianina
+# Zo Lalaina Andrianina ANDRIANANTENAINA 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zo-lalaina-andrianina-andrianantenaina-b6a3a4358)  
  
-📧 lalaina.andrianina@aims.ac.rw | 
+📧 lalaina.andrianina@aims.ac.rw | zojoujoule@gmail.com
 
 ---
 
