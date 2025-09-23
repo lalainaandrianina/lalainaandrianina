@@ -2,8 +2,8 @@
 # ANDRIANANTENAINA Zo Lalaina Andrianina
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zo-lalaina-andrianina-andrianantenaina-b6a3a4358)  
-[![GitHub](https://img.shields.io/badge/GitHub-%2312100E.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joujoule2425)  
-📧 lalaina.andrianina@aims.ac.rw | 📞 +250 7992640412
+ 
+📧 lalaina.andrianina@aims.ac.rw | 
 
 ---
 
